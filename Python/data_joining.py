@@ -12,6 +12,8 @@ from DataAggregation.ItemsAggregator import ItemsAggregator
 from DataAggregation.EmotionAggregator import EmotionAggregator
 
 
+
+
 def match(re_pattern, collection: Iterable[Path]) -> Iterable[Path]:
     return filter(lambda p: re.match(re_pattern, p.name), collection)
 
