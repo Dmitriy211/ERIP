@@ -19,3 +19,5 @@ namespace ScienceKit
         internal static void LogWarning(object data) => _logSource.LogWarning(data);
     }
 }
+
+// I hate C#
